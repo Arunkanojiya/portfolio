@@ -184,7 +184,7 @@ export const portfolioData = {
       demoUrl: "https://example.com/taskly-demo",
       githubUrl: "https://github.com/Arunkanojiya/TASKLY",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
-      image: getAssetUrl("/images/projects/taskly.svg"),
+      image: getAssetUrl("/images/projects/taskly"),
     },
     {
       id: "ssphere",
@@ -236,7 +236,7 @@ export const portfolioData = {
       demoUrl: "https://example.com/travel-diary-demo",
       githubUrl: "https://github.com/Arunkanojiya/TravelDiary",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
-      image: getAssetUrl("/images/projects/travel-diary.svg"),
+      image: getAssetUrl("/images/projects/travel"),
     },
   ] as ProjectItem[],
 
