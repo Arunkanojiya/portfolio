@@ -122,38 +122,35 @@ export const portfolioData = {
     {
       title: "Frontend Development",
       skills: [
-        { name: "React.js", level: "Advanced" },
-        { name: "TypeScript", level: "Proficient" },
-        { name: "JavaScript (ES6+)", level: "Advanced" },
-        { name: "Tailwind CSS", level: "Advanced" },
-        { name: "HTML5", level: "Advanced" },
-        { name: "CSS3", level: "Advanced" },
+        { name: "React.js" },
+        { name: "TypeScript" },
+        { name: "JavaScript (ES6+)" },
+        { name: "Tailwind CSS" },
+        { name: "HTML5" },
+        { name: "CSS3" },
       ],
     },
     {
       title: "Backend & APIs",
       skills: [
-        { name: "Node.js", level: "Advanced" },
-        { name: "Express.js", level: "Advanced" },
-        { name: "REST APIs", level: "Advanced" },
-        { name: "JWT Authentication", level: "Advanced" },
+        { name: "Node.js" },
+        { name: "Express.js" },
+        { name: "REST APIs" },
+        { name: "JWT Authentication" },
       ],
     },
     {
       title: "Database & Modeling",
-      skills: [
-        { name: "MongoDB", level: "Advanced" },
-        { name: "Mongoose ODM", level: "Advanced" },
-      ],
+      skills: [{ name: "MongoDB" }, { name: "Mongoose ODM" }],
     },
     {
       title: "DevOps & Tools",
       skills: [
-        { name: "Git", level: "Advanced" },
-        { name: "GitHub", level: "Advanced" },
-        { name: "Docker", level: "Familiar" },
-        { name: "GitHub Actions", level: "Familiar" },
-        { name: "Postman", level: "Advanced" },
+        { name: "Git" },
+        { name: "GitHub" },
+        { name: "Docker" },
+        { name: "GitHub Actions" },
+        { name: "Postman" },
       ],
     },
   ] as SkillCategory[],
@@ -181,7 +178,7 @@ export const portfolioData = {
         "Dedicated administrator dashboard with user management and activity logs",
         "Responsive, high-contrast dashboard with clean sorting and search filtering",
       ],
-      demoUrl: "https://example.com/taskly-demo",
+      //demoUrl: "https://example.com/taskly-demo",
       githubUrl: "https://github.com/Arunkanojiya/TASKLY",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
       image: getAssetUrl("/images/projects/taskly"),
@@ -207,7 +204,7 @@ export const portfolioData = {
         "Dynamic product catalog with category, price, and size filtering",
         "Admin control suite for inventory tracking, order dispatch, and product editing",
       ],
-      demoUrl: "https://example.com/ssphere-demo",
+      //demoUrl: "https://example.com/ssphere-demo",
       githubUrl: "https://github.com/Arunkanojiya/Ssphere",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
       image: getAssetUrl("/images/projects/ssphere.svg"),
@@ -294,11 +291,26 @@ export const portfolioData = {
   // 🖼️ These 9 images power the infinite auto-sliding strip.
   // You can replace these images in public/images/photos/ or change these paths!
   photoShowcase: [
-    { src: getAssetUrl("/images/photos/photo-1.jpg"), alt: "Developer workspace setup" },
-    { src: getAssetUrl("/images/photos/photo-2.jpg"), alt: "Coding on multi-monitor setup" },
-    { src: getAssetUrl("/images/photos/photo-3.jpg"), alt: "Modern tech setup" },
-    { src: getAssetUrl("/images/photos/photo-4.jpg"), alt: "Keyboard and clean desk" },
-    { src: getAssetUrl("/images/photos/photo-5.jpg"), alt: "Code review & planning" },
+    {
+      src: getAssetUrl("/images/photos/photo-1.jpg"),
+      alt: "Developer workspace setup",
+    },
+    {
+      src: getAssetUrl("/images/photos/photo-2.jpg"),
+      alt: "Coding on multi-monitor setup",
+    },
+    {
+      src: getAssetUrl("/images/photos/photo-3.jpg"),
+      alt: "Modern tech setup",
+    },
+    {
+      src: getAssetUrl("/images/photos/photo-4.jpg"),
+      alt: "Keyboard and clean desk",
+    },
+    {
+      src: getAssetUrl("/images/photos/photo-5.jpg"),
+      alt: "Code review & planning",
+    },
     {
       src: getAssetUrl("/images/photos/photo-6.jpg"),
       alt: "Hardware and development tools",
@@ -307,7 +319,10 @@ export const portfolioData = {
       src: getAssetUrl("/images/photos/photo-7.jpg"),
       alt: "Tech conference & collaboration",
     },
-    { src: getAssetUrl("/images/photos/photo-8.jpg"), alt: "Software architecture session" },
+    {
+      src: getAssetUrl("/images/photos/photo-8.jpg"),
+      alt: "Software architecture session",
+    },
     {
       src: getAssetUrl("/images/photos/photo-9.jpg"),
       alt: "Developer thinking & designing",
