@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
-import { Mail, Phone, FileDown } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { portfolioData } from "../data/portfolioData";
-import { XIcon, InstagramIcon, GithubIcon, LinkedinIcon } from "./Icons";
+import { GithubIcon, LinkedinIcon } from "./Icons";
 import { Container } from "./Container";
 
 export const Hero: React.FC = () => {
