@@ -93,30 +93,6 @@ export const Hero: React.FC = () => {
 
           {/* Social Icons row */}
           <div className="mt-6 flex items-center gap-6">
-            {portfolioData.socials.x && (
-              <a
-                href={portfolioData.socials.x}
-                target="_blank"
-                rel="noreferrer"
-                className="group -m-1 p-1 text-muted-foreground transition hover:text-foreground"
-                aria-label="X (Twitter)"
-              >
-                <XIcon className="h-5 w-5" />
-              </a>
-            )}
-
-            {portfolioData.socials.instagram && (
-              <a
-                href={portfolioData.socials.instagram}
-                target="_blank"
-                rel="noreferrer"
-                className="group -m-1 p-1 text-muted-foreground transition hover:text-foreground"
-                aria-label="Instagram"
-              >
-                <InstagramIcon className="h-5 w-5" />
-              </a>
-            )}
-
             {portfolioData.socials.github && (
               <a
                 href={portfolioData.socials.github}
@@ -150,7 +126,6 @@ export const Hero: React.FC = () => {
                 <Mail className="h-5 w-5 stroke-[1.75]" />
               </a>
             )}
-
             {portfolioData.personal.phone && (
               <a
                 href={`tel:${portfolioData.personal.phone}`}
