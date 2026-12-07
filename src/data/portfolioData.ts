@@ -78,8 +78,8 @@ export const portfolioData = {
     github: "https://github.com/Arunkanojiya",
     linkedin: "https://www.linkedin.com/in/arun-kanojiya-898346369",
     email: "mailto:arun18.dev@gmail.com",
-    x: "https://x.com",
-    instagram: "https://instagram.com",
+    //x: "https://x.com",
+    //instagram: "https://instagram.com",
   },
 
   // ─── ABOUT ME ───────────────────────────────────────────────────────────────
