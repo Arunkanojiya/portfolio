@@ -230,7 +230,7 @@ export const portfolioData = {
         "Instant client-side and server-side search by destination, tag, or title",
         "Date-based timeline filtering to easily revisit travels chronologically",
       ],
-      demoUrl: "https://example.com/travel-diary-demo",
+      //demoUrl: "https://example.com/travel-diary-demo",
       githubUrl: "https://github.com/Arunkanojiya/TravelDiary",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
       image: getAssetUrl("/images/projects/travel.png"),
