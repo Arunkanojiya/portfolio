@@ -207,7 +207,7 @@ export const portfolioData = {
       //demoUrl: "https://example.com/ssphere-demo",
       githubUrl: "https://github.com/Arunkanojiya/Ssphere",
       // 🖼️ PROJECT IMAGE PLACEHOLDER: Replace with your screenshot in public/images/projects/
-      image: getAssetUrl("/images/projects/ssphere.svg"),
+      image: getAssetUrl("/images/projects/ssphere.png"),
     },
     {
       id: "travel-diary",
